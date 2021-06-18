@@ -35,7 +35,7 @@ https://github.com/edamontology/edamontology/issues?q=is%3Aopen+is%3Aissue+autho
         <oboInOwl:hasExactSynonym>Virtual Cell Markup Language</oboInOwl:hasExactSynonym>
         <file_extension>xml</file_extension>
         <file_extension>vcml</file_extension>
-        <media_type>application/vcml+xml</media_type>
+        <media_type rdf:resource="http://www.iana.org/assignments/media-types/application/vcml+xml"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/edam#edam"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/edam#formats"/>
         <oboInOwl:hasDefinition>Format for models developed with the Virtual Cell biomodeling and simulation software suite.</oboInOwl:hasDefinition>
